@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="estilo.css">
+        <title>Ejemplo de Formulario</title>
+    </head>
+    <body>
+        <form action="#" method="post">
+            <!-- Etiqueta y campo de entrada de texto -->
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" aria-label="Ingrese su nombre" tabindex="1" required>
+            <!-- Etiqueta y campo de selección -->
+             <label for="pais">País:</label>
+             <select id="pais" name="pais" aria-label="Seleccione su país" tabindex="2" required>
+             <option value="" disabled selected>--Seleccione--</option>
+             <option value="es">España</option>
+             <option value="mx">México</option>
+             <option value="ar">Argentina</option>
+            </select>
+            <!-- Etiqueta y campo de área de texto -->
+            <label for="comentarios">Comentarios:</label>
+            <textarea id="comentarios" name="comentarios" aria-label="Ingrese sus comentarios" tabindex="3" required></textarea>
+            <!-- Botón de envío del formulario -->
+             <button type="submit" aria-label="Enviar formulario" tabindex="4">Enviar</button>
+         </form>
+    </body>
+</html>
